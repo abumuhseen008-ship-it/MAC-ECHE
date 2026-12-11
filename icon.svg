@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0A1A3A" />
+  <rect x="84" y="96" width="344" height="320" rx="44" fill="#112954" stroke="#1E3F78" stroke-width="6" />
+  <rect x="84" y="96" width="344" height="72" rx="28" fill="#15803D" />
+  <rect x="84" y="138" width="344" height="30" fill="#15803D" />
+  <!-- Crisp geometric M E monogram -->
+  <path d="M138 354V222h32l42 74 42-74h32v132h-30v-78l-34 58h-20l-34-58v78h-30z" fill="#FFFFFF" />
+  <path d="M312 354V222h82v26h-52v26h46v26h-46v28h54v26h-84z" fill="#34D399" />
+</svg>
