@@ -1,0 +1,6 @@
+{
+  "name": "MAC ECHE BEST GLOBAL VENTURES",
+  "description": "Mobile business management app for inventory, sales receipts, customer debtors, expenses, and financial reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
